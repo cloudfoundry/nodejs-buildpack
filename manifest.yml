@@ -93,6 +93,14 @@ dependencies:
   - cflinuxfs5
   source: https://nodejs.org/dist/v26.13.1/node-v26.13.1.tar.gz
   source_sha256: 60c6cdf11c3e9d5932fccd0eafae77f1152661584e129047684cb8646f228d3e
+- name: node
+  version: 26.14.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/node/node_26.14.0_linux_x64_cflinuxfs5_1c563ae1.tgz
+  sha256: 1c563ae1200adb496a9d8c7cc5cf9d024dff97b3bbc664da13baa4e27fad6b69
+  cf_stacks:
+  - cflinuxfs5
+  source: https://nodejs.org/dist/v26.14.0/node-v26.14.0.tar.gz
+  source_sha256: 1e922b2dfe8f04a58e8af7c1f77caf0e346a5095a9f84a928c8a10cbfcb91c0e
 - name: pnpm
   version: 12.25.1
   uri: https://buildpacks.cloudfoundry.org/dependencies/pnpm/pnpm_12.25.1_linux_x64_any-stack_390495e9.tgz

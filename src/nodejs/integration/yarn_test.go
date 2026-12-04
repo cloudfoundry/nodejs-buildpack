@@ -114,10 +114,8 @@ func testYarn(platform switchblade.Platform, fixtures string) func(*testing.T, s
 				deployment, logs, err := platform.Deploy.Execute(name, source)
 				Expect(err).NotTo(HaveOccurred())
 
-				Expect(logs).To(ContainLines(
-					ContainSubstring("Installed yarn (berry)"),
-					ContainSubstring("Installing node modules (yarn.lock) [yarn berry]"),
-				))
+				Expect(logs).To(ContainLines(ContainSubstring("Installed yarn (berry)")))
+				Expect(logs).To(ContainLines(ContainSubstring("Installing node modules (yarn.lock) [yarn berry]")))
 				Expect(logs).NotTo(ContainSubstring("Installed yarn 1."))
 				Expect(logs).NotTo(ContainSubstring("gzip"))
 

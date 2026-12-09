@@ -70,6 +70,22 @@ dependencies:
   source: https://nodejs.org/dist/v22.23.5/node-v22.23.5.tar.gz
   source_sha256: 5ae198a2ec0513ea8b7ef28f71094c9a7931a44e4db17b1734d76fe958e0ff36
 - name: node
+  version: 22.24.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/node/node_22.24.0_linux_x64_cflinuxfs4_a2cef4ad.tgz
+  sha256: a2cef4ad2ecf3fc367f926ed889f7d2ed68b8e77134e388f53b4b63f5f057829
+  cf_stacks:
+  - cflinuxfs4
+  source: https://nodejs.org/dist/v22.24.0/node-v22.24.0.tar.gz
+  source_sha256: 5101757e07cb75fc6daf35acad97d46ec4358c1e04782213f75a2821a0ba809e
+- name: node
+  version: 22.24.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/node/node_22.24.0_linux_x64_cflinuxfs5_f7bebd45.tgz
+  sha256: f7bebd452055e15dd9c6e235a2bd4a825fcb0625101896ee76436a94e6428905
+  cf_stacks:
+  - cflinuxfs5
+  source: https://nodejs.org/dist/v22.24.0/node-v22.24.0.tar.gz
+  source_sha256: 5101757e07cb75fc6daf35acad97d46ec4358c1e04782213f75a2821a0ba809e
+- name: node
   version: 24.22.3
   uri: https://buildpacks.cloudfoundry.org/dependencies/node/node_24.22.3_linux_x64_cflinuxfs4_546645ee.tgz
   sha256: 546645ee66be4f2d4092b869ff9246c510bfd1fc24fd8f9250330c4d273cc344

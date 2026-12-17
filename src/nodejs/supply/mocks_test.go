@@ -208,6 +208,43 @@ func (mr *MockNPMMockRecorder) Rebuild(arg0 interface{}) *gomock.Call {
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Rebuild", reflect.TypeOf((*MockNPM)(nil).Rebuild), arg0)
 }
 
+// MockYarn is a mock of Yarn interface.
+type MockYarn struct {
+	ctrl     *gomock.Controller
+	recorder *MockYarnMockRecorder
+}
+
+// MockYarnMockRecorder is the mock recorder for MockYarn.
+type MockYarnMockRecorder struct {
+	mock *MockYarn
+}
+
+// NewMockYarn creates a new mock instance.
+func NewMockYarn(ctrl *gomock.Controller) *MockYarn {
+	mock := &MockYarn{ctrl: ctrl}
+	mock.recorder = &MockYarnMockRecorder{mock}
+	return mock
+}
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockYarn) EXPECT() *MockYarnMockRecorder {
+	return m.recorder
+}
+
+// Build mocks base method.
+func (m *MockYarn) Build(buildDir, cacheDir string, isBerry bool) error {
+	m.ctrl.T.Helper()
+	ret := m.ctrl.Call(m, "Build", buildDir, cacheDir, isBerry)
+	ret0, _ := ret[0].(error)
+	return ret0
+}
+
+// Build indicates an expected call of Build.
+func (mr *MockYarnMockRecorder) Build(buildDir, cacheDir, isBerry interface{}) *gomock.Call {
+	mr.mock.ctrl.T.Helper()
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Build", reflect.TypeOf((*MockYarn)(nil).Build), buildDir, cacheDir, isBerry)
+}
+
 // MockPNPM is a mock of PNPM interface.
 type MockPNPM struct {
 	ctrl     *gomock.Controller
@@ -257,43 +294,6 @@ func (m *MockPNPM) Rebuild(arg0 string) error {
 func (mr *MockPNPMMockRecorder) Rebuild(arg0 interface{}) *gomock.Call {
 	mr.mock.ctrl.T.Helper()
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Rebuild", reflect.TypeOf((*MockPNPM)(nil).Rebuild), arg0)
-}
-
-// MockYarn is a mock of Yarn interface.
-type MockYarn struct {
-	ctrl     *gomock.Controller
-	recorder *MockYarnMockRecorder
-}
-
-// MockYarnMockRecorder is the mock recorder for MockYarn.
-type MockYarnMockRecorder struct {
-	mock *MockYarn
-}
-
-// NewMockYarn creates a new mock instance.
-func NewMockYarn(ctrl *gomock.Controller) *MockYarn {
-	mock := &MockYarn{ctrl: ctrl}
-	mock.recorder = &MockYarnMockRecorder{mock}
-	return mock
-}
-
-// EXPECT returns an object that allows the caller to indicate expected use.
-func (m *MockYarn) EXPECT() *MockYarnMockRecorder {
-	return m.recorder
-}
-
-// Build mocks base method.
-func (m *MockYarn) Build(buildDir, cacheDir string, isBerry bool) error {
-	m.ctrl.T.Helper()
-	ret := m.ctrl.Call(m, "Build", buildDir, cacheDir, isBerry)
-	ret0, _ := ret[0].(error)
-	return ret0
-}
-
-// Build indicates an expected call of Build.
-func (mr *MockYarnMockRecorder) Build(buildDir, cacheDir, isBerry interface{}) *gomock.Call {
-	mr.mock.ctrl.T.Helper()
-	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Build", reflect.TypeOf((*MockYarn)(nil).Build), buildDir, cacheDir, isBerry)
 }
 
 // MockStager is a mock of Stager interface.

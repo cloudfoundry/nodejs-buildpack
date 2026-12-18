@@ -86,14 +86,6 @@ dependencies:
   source: https://nodejs.org/dist/v24.24.0/node-v24.24.0.tar.gz
   source_sha256: df65a3fd8b2fb1a1b17f6d5dcc20c17345f702794784f41f1ca531273c893180
 - name: node
-  version: 26.15.0
-  uri: https://buildpacks.cloudfoundry.org/dependencies/node/node_26.15.0_linux_x64_cflinuxfs5_37c853be.tgz
-  sha256: 37c853be49abadeba6499b896138a6c82597f24737c387875973a1271aef9bd7
-  cf_stacks:
-  - cflinuxfs5
-  source: https://nodejs.org/dist/v26.15.0/node-v26.15.0.tar.gz
-  source_sha256: 8f9969be7f77b5814ac1981cd1f1c1b5bb1dce45f48f9d7632670f41611c648c
-- name: node
   version: 26.15.1
   uri: https://buildpacks.cloudfoundry.org/dependencies/node/node_26.15.1_linux_x64_cflinuxfs5_003c0186.tgz
   sha256: 003c01861d84fb46b028c8f5461fd73785ea5f9f6f6a49e058c7247626da2bf4
